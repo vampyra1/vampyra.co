@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vampyra Bar Valencia</title>
+  <meta name="description" content="Vampyra Bar en Valencia, Cabanyal. Café, almuerzos, copas y ambiente gótico cerca de la playa.">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: #090909;
+      color: #f5f0e8;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px;
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.95)), #180006;
+    }
+
+    h1 {
+      font-size: 82px;
+      margin: 0;
+      color: #ffffff;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      text-shadow: 0 0 20px #b00025;
+    }
+
+    h2 {
+      color: #ffffff;
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 20px;
+      max-width: 800px;
+      line-height: 1.6;
+    }
+
+    .subtitle {
+      color: #d8b8b8;
+      font-size: 24px;
+      margin-top: 15px;
+    }
+
+    .bat {
+      font-size: 60px;
+      margin-bottom: 15px;
+    }
+
+    .buttons {
+      margin-top: 30px;
+    }
+
+    a.button {
+      display: inline-block;
+      margin: 8px;
+      padding: 14px 24px;
+      background: #8b001d;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 25px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #151515;
+      border: 1px solid #8b001d;
+      border-radius: 18px;
+      padding: 25px;
+    }
+
+    .card h3 {
+      color: #fff;
+      margin-top: 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 35px 20px;
+      background: #050505;
+      color: #b8a8a8;
+      border-top: 1px solid #8b001d;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 48px;
+      }
+
+      p {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="bat">🦇</div>
+    <h1>Vampyra</h1>
+    <p class="subtitle">Bar gótico en Valencia, Cabanyal</p>
+    <p>Pintor Ferrandis 14, Valencia</p>
+
+    <div class="buttons">
+      <a class="button" href="https://www.google.com/maps/search/?api=1&query=Pintor+Ferrandis+14+Valencia" target="_blank">Cómo llegar</a>
+      <a class="button" href="tel:+34644460964">Llamar</a>
+      <a class="button" href="mailto:contact@vampyra.co">Email</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Bienvenido a Vampyra</h2>
+    <p>
+      Vampyra es un bar con ambiente gótico, inspiración de Transilvania,
+      detalles oscuros y un toque de taberna pirata. Un lugar diferente en
+      Valencia para tomar café, almorzar, beber algo y disfrutar cerca de la playa.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Café y almuerzos</h3>
+        <p>Café, tostadas, bocadillos y platos especiales de la casa.</p>
+      </div>
+
+      <div class="card">
+        <h3>Copas y cócteles</h3>
+        <p>Bebidas, chupitos y cócteles con estilo Vampyra.</p>
+      </div>
+
+      <div class="card">
+        <h3>Ambiente alternativo</h3>
+        <p>Un espacio para artistas, música y gente joven de Valencia.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Especial de la casa</h2>
+    <p>
+      <strong>Almuerzo Vampyra:</strong> huevos, cebolla caramelizada, bacon,
+      pollo a la plancha y ensalada con tomate, lechuga y aguacate.
+    </p>
+  </section>
+
+  <section>
+    <h2>Horario</h2>
+    <p><strong>Lunes:</strong> cerrado</p>
+    <p><strong>Martes a domingo:</strong> 07:00 - 14:00</p>
+  </section>
+
+  <section>
+    <h2>Contacto</h2>
+    <p><strong>Dirección:</strong> Pintor Ferrandis 14, Valencia</p>
+    <p><strong>Teléfono / WhatsApp:</strong> 644 460 964</p>
+    <p><strong>Email:</strong> contact@vampyra.co</p>
+    <p><strong>Web:</strong> vampyra.co</p>
+  </section>
+
+  <footer>
+    <p>Vampyra Bar Valencia © 2026</p>
+  </footer>
+</body>
+</html>
